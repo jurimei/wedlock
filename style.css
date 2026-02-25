@@ -1,0 +1,125 @@
+:root {
+  --pink: #f7c6d9;
+  --deep-pink: #e88ab0;
+  --black: #111;
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, var(--white), var(--pink));
+  color: var(--black);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+header {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(circle at top, var(--pink), var(--white));
+}
+
+.hero { padding: 40px 20px; }
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(3rem, 6vw, 5rem);
+  color: var(--deep-pink);
+  text-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.names { font-size: clamp(2rem, 4vw, 3rem); margin: 1rem 0; letter-spacing: 3px; }
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  background: var(--deep-pink);
+  color: var(--white);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: .3s;
+  box-shadow: 0 6px 18px rgba(0,0,0,.25);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: var(--black);
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: rgba(255,255,255,0.85);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+  backdrop-filter: blur(8px);
+}
+
+.title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.8rem;
+  color: var(--deep-pink);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.details { text-align: center; line-height: 2; font-size: 1.1rem; }
+
+/* GALLERY STYLES */
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.photo-item {
+  background: var(--white);
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.photo-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.photo-item:hover {
+  transform: scale(1.05);
+}
+
+.map-container { margin-top: 20px; border-radius: 15px; overflow: hidden; }
+
+footer { text-align: center; padding: 40px; opacity: 0.7; font-size: 0.9rem; }
+
+@media (max-width: 600px) {
+  .nav-menu { flex-direction: column; align-items: center; }
+  .btn { width: 200px; }
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding of Julie Mae & Antonio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<header id="home">
+  <div class="hero">
+    <h1>We're Getting Married</h1>
+    <div class="names">Julie Mae & Antonio</div>
+    <div class="date">June 12, 2027 • San Jose City, Nueva Ecija</div>
+    
+    <div class="nav-menu">
+      <button class="btn" onclick="window.location.href='index.html'">Invitation</button>
+      <button class="btn" onclick="window.location.href='guests.html'">Guests</button>
+      <button class="btn" onclick="scrollToSection('gallery')">Gallery</button>
+      <button class="btn" onclick="scrollToSection('location')">Location</button>
+      <button class="btn" onclick="scrollToSection('outfit')">Outfit</button>
+    </div>
+  </div>
+</header>
+
+<section id="details">
+  <div class="card">
+    <div class="title">The Wedding</div>
+    <div class="details">
+      Together with their families,<br><br>
+      <b>Julie Mae Incierto</b> & <b>Antonio Banderas</b><br><br>
+      joyfully invite you to celebrate their marriage.<br><br>
+      Ceremony: 4:00 PM<br>
+      St. Joseph the Worker Cathedral<br>
+      Reception to follow at Bandera's Residence Abar 1st San Jose City
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="title">Our Photoshoot</div>
+  <div class="gallery-container">
+    <div class="photo-item"><img src="images/1.png" alt="Photo 1"></div>
+    <div class="photo-item"><img src="images/2.png" alt="Photo 2"></div>
+    <div class="photo-item"><img src="images/3.png" alt="Photo 3"></div>
+    <div class="photo-item"><img src="images/4.png" alt="Photo 4"></div>
+  </div>
+</section>
+
+<section id="location">
+  <div class="title">Location</div>
+  <div class="card">
+    <div class="details">
+      <b>St. Joseph the Worker Cathedral</b><br>
+      Maharlika Highway, San Jose City, Nueva Ecija<br><br>
+    </div>
+    <div class="map-container">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3839.863162799321!2d120.9888998758832!3d15.784814946927404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3391295874220b33%3A0x7d6b38c64223f11d!2sSt.%20Joseph%20the%20Worker%20Cathedral!5e0!3m2!1sen!2sph!4v1700000000000" 
+        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<section id="outfit">
+  <div class="title">Required Outfit</div>
+  <div class="card details">
+    <p><b>Dress Code: Black Tie Optional</b></p>
+    <p>Gentlemen: Barong Tagalog or dark formal suit.</p>
+    <p>Ladies: Long gown or formal Filipiniana.</p>
+  </div>
+</section>
+
+<footer>Made with ❤ for our special day</footer>
+
+<script>
+function scrollToSection(id) {
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
